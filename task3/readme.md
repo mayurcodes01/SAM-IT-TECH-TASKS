@@ -1,0 +1,3 @@
+3. Password Generator:
+   
+The Password Generator is a Python-based cybersecurity application designed to create strong, random, and secure passwords. It uses Python's secrets module to generate cryptographically secure passwords, making them more suitable for security-sensitive applications than passwords generated using ordinary random functions. Users can customize password length, choose whether to include letters, numbers, and special characters, and generate multiple passwords simultaneously. The application also provides an optional feature to exclude look-alike characters such as I, l, 1, O, and 0 to improve readability. Additionally, it estimates password entropy and categorizes generated passwords according to their estimated strength.
